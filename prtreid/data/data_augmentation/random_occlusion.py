@@ -9,9 +9,7 @@ import matplotlib.pyplot as plt
 import skimage.data
 import cv2
 import PIL.Image
-from albumentations import (
-    DualTransform, functional
-)
+from albumentations import DualTransform
 
 
 def main():
